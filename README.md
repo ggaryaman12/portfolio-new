@@ -33,3 +33,5 @@ Vercel, auto-deploys on push to `main`. `vercel.json` redirects the old `/works`
 Visitors load Framer directly. Do not replace this with a server-side copy: Framer's acceptable use policy forbids automated copying of hosted content. Keep the "Made in Framer" badge visible.
 
 Files in this repo win over Framer, so older links (`/work`, `/about`, `/case-*`) keep working. To go back to the old homepage, restore `index.html` and `sitemap.xml` from git history and remove `rewrites` from `vercel.json`.
+
+The link preview (title, description, image) lives in `framer.html`, not Framer. To change the image, add a new 1200x630 file to `assets/` under a new name and update `og:image`; `assets/` is cached for a year.
