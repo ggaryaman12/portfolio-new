@@ -26,3 +26,8 @@ Edit copy/links/projects in `tools/build.py`, rebuild, commit.
 
 ## Deploy
 Vercel, auto-deploys on push to `main`. `vercel.json` redirects the old `/works`, `/side-quests`, and Framer-style `/jugnoo-project`, `/plant-parents-2` URLs.
+
+## Framer site on the custom domain
+`/`, `/about-me`, `/projects`, `/projects/*` and `/sitemap.xml` are served from https://radhikaselement.framer.website by `api/framer.mjs`. Publish in Framer and the domain updates in about a minute; no redeploy needed.
+
+Static files in this repo win over Framer, so older links (`/work`, `/about`, `/case-*`) keep working. To go back to the old homepage, restore `index.html` and `sitemap.xml` from git history and remove `rewrites` from `vercel.json`.
